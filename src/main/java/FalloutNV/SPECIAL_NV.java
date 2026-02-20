@@ -1,6 +1,6 @@
-package Fallout3;
+package FalloutNV;
 
-public class SPECIAL {
+public class SPECIAL_NV {
     static int forca = 1;
     static int percepcao = 1;
     static int resistencia = 1;
@@ -9,7 +9,7 @@ public class SPECIAL {
     static int agilidade = 1;
     static int sorte = 1;
 
-    public static void mostrarSpecial() {
+    public static void mostrarSpecial_NV() {
         System.out.println("========== SPECIAL ==========");
         System.out.println("FORÇA = " + forca);
         System.out.println("PERCEPÇÃO = " + percepcao);

@@ -1,6 +1,6 @@
 package Fallout3;
 
-public class Skills {
+public class Skills_FO3 {
     static int negociar = 2;
     static int armasGrandes = 2;
     static int armasDeEnergia = 2;
@@ -15,7 +15,7 @@ public class Skills {
     static int dialogo = 2;
     static int desarmado = 2;
 
-    public static void mostrarSkills() {
+    public static void mostrarSkills_FO3() {
         System.out.println("========== SKILLS ==========");
         System.out.println("NEGOCIAR = " + negociar);
         System.out.println("ARMAS GRANDES = " + armasGrandes);
