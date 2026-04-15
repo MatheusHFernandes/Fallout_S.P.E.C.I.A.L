@@ -1,6 +1,7 @@
 package Fallout3;
 
 import static Fallout3.SPECIAL_FO3.agilidade;
+import static Fallout3.SPECIAL_FO3.aplicarSorte;
 import static Fallout3.SPECIAL_FO3.carisma;
 import static Fallout3.SPECIAL_FO3.forca;
 import static Fallout3.SPECIAL_FO3.inteligencia;
@@ -60,22 +61,4 @@ public class Skills_FO3 {
         aplicarSorte();
     }
     
-    public static void aplicarSorte() {
-        int bonus = sorte / 2;
-
-        negociar += bonus;
-        armasGrandes += bonus;
-        armasDeEnergia += bonus;
-        explosivos += bonus;
-        arrombamento += bonus;
-        medicina += bonus;
-        armasbrancas += bonus;
-        reparo += bonus;
-        ciencia += bonus;
-        armaspequenas += bonus;
-        furtividade += bonus;
-        dialogo += bonus;
-        desarmado += bonus;
-
-    }
 }

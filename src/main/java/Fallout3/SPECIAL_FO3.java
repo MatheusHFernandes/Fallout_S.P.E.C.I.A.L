@@ -1,5 +1,19 @@
 package Fallout3;
 
+import static Fallout3.Skills_FO3.armasDeEnergia;
+import static Fallout3.Skills_FO3.armasGrandes;
+import static Fallout3.Skills_FO3.armasbrancas;
+import static Fallout3.Skills_FO3.armaspequenas;
+import static Fallout3.Skills_FO3.arrombamento;
+import static Fallout3.Skills_FO3.ciencia;
+import static Fallout3.Skills_FO3.desarmado;
+import static Fallout3.Skills_FO3.dialogo;
+import static Fallout3.Skills_FO3.explosivos;
+import static Fallout3.Skills_FO3.furtividade;
+import static Fallout3.Skills_FO3.medicina;
+import static Fallout3.Skills_FO3.negociar;
+import static Fallout3.Skills_FO3.reparo;
+
 public class SPECIAL_FO3 {
 
     static int forca = 1;
@@ -39,5 +53,24 @@ public class SPECIAL_FO3 {
         System.out.println("INTELIGÊNCIA = " + inteligencia);
         System.out.println("AGILIDADE = " + agilidade);
         System.out.println("SORTE = " + sorte);
+    }
+    
+    public static void aplicarSorte() {
+        int bonus = sorte / 2;
+
+        negociar += bonus;
+        armasGrandes += bonus;
+        armasDeEnergia += bonus;
+        explosivos += bonus;
+        arrombamento += bonus;
+        medicina += bonus;
+        armasbrancas += bonus;
+        reparo += bonus;
+        ciencia += bonus;
+        armaspequenas += bonus;
+        furtividade += bonus;
+        dialogo += bonus;
+        desarmado += bonus;
+
     }
 }

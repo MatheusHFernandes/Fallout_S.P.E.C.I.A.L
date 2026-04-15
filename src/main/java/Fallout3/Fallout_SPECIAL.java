@@ -1,4 +1,8 @@
+package Fallout3;
+
 import Fallout3.SPECIAL_FO3;
+import Fallout3.Estatisticas_Derivadas;
+import static Fallout3.Estatisticas_Derivadas.atualizarEstDrv;
 import Fallout3.Skills_FO3;
 import java.util.Scanner;
 
@@ -7,7 +11,7 @@ public class Fallout_SPECIAL {
 
     public static void main(String[] args) {
     
-    /*Scanner leitor = new Scanner(System.in);
+   /* Scanner leitor = new Scanner(System.in);
     int opcao = -1;
 
     // Laço de repetição para manter o programa rodando
@@ -49,23 +53,31 @@ public class Fallout_SPECIAL {
     }
 
     leitor.close(); */
-        
-       /* SPECIAL_FO3.mostrarSpecial_FO3();
+     
+    
+        Estatisticas_Derivadas.mostrarEstDerv();
+   
+        SPECIAL_FO3.mostrarSpecial_FO3();
+       
         Skills_FO3.mostrarSkills_FO3();
         
         SPECIAL_FO3.padraoSpecial();
         SPECIAL_FO3.mostrarSpecial_FO3();
         
+        atualizarEstDrv();
+        Estatisticas_Derivadas.mostrarEstDerv();
+      
         Skills_FO3.atualizarSkills();
-        
         Skills_FO3.mostrarSkills_FO3();
         
         SPECIAL_FO3.maxSpecial();
         SPECIAL_FO3.mostrarSpecial_FO3();
         
-        Skills_FO3.atualizarSkills();
+        atualizarEstDrv();
+        Estatisticas_Derivadas.mostrarEstDerv();
         
+        Skills_FO3.atualizarSkills();
         Skills_FO3.mostrarSkills_FO3();
-        */
+ 
     }
 }

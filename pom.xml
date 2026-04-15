@@ -10,4 +10,5 @@
         <maven.compiler.release>23</maven.compiler.release>
         <exec.mainClass>com.mycompany.fallout_s.p.e.c.i.a.l.Fallout_SPECIAL</exec.mainClass>
     </properties>
+    <name>Fallout3_S.P.E.C.I.A.L</name>
 </project>
